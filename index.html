@@ -50,7 +50,7 @@ button,a.b{background:#d9b36c;color:#17120b;display:inline-block}input:not([type
 <h2>Men’s drawer</h2><button class="tog">Open the drawer</button><div class="cab"><div class="dr" id="dm"></div><button class="front" aria-label="Open or close the Men’s drawer"><span></span></button></div><h2>Women’s drawer</h2><button class="tog">Open the drawer</button><div class="cab"><div class="dr" id="dw"></div><button class="front" aria-label="Open or close the Women’s drawer"><span></span></button></div></section>
 <section id="info" hidden><button id="back">← Back to drawer</button><h2 id="nm"></h2><p id="ds"></p>
 <div id="stage"></div><button id="more">Choose another colour</button><div class="cab" id="cc"><div class="dr" id="cd"></div></div><p>Drag to rotate.</p>
-<label>Add photos of this watch<br><input id="f" type="file" accept="image/*" multiple></label><p id="fm" role="status"></p>
+<label hidden>Add photos of this watch<br><input id="f" type="file" accept="image/*" multiple></label><p id="fm" role="status"></p>
 <button id="add">Add to cart</button> <button id="buy">Buy now</button></section>
 <section><h2>Find your next favourite</h2><p><b>For work:</b> silver or blue.<br><b>For celebrations:</b> black or brown.<br><b>To stand out:</b> turquoise or green.<br><b>Gifting?</b> Pick a colour they love.</p><p>Easy ordering: choose a watch, pick UPI or cash on delivery, then send your order on WhatsApp.</p></section>
 <section id="cart"><h2>Your cart</h2><div id="c"></div>
@@ -58,7 +58,7 @@ button,a.b{background:#d9b36c;color:#17120b;display:inline-block}input:not([type
 <input id="n" placeholder="Name" aria-label="Name"><input id="ph" placeholder="Phone number" inputmode="tel" aria-label="Phone number"><input id="a" placeholder="Address with PIN code" aria-label="Address">
 <button id="o">Place order</button><p id="t" role="status"></p><div id="x"></div></section>
 </main><script>
-const SELLER_WHATSAPP="",UPI_ID="";
+const SELLER_WHATSAPP="917090094542",UPI_ID="";
 const $=i=>document.getElementById(i);
 const W=[["Casio Blue Chronograph",1499,"Make a smart impression: deep blue dial, three subdials, date and steel bracelet. Marked 50M water resistant."],["Cygnus Swimmer 100",1299,"Clean and minimal: a black dial with a polished two-tone look that suits office and evening wear."],["Casio Brown Dial Leather",1399,"Warm and classic: a shaded brown dial with a dark leather strap. Marked 50M water resistant."],["Casio Blue Dial Date",1599,"An everyday favourite look: rich blue dial, date window, quartz movement and steel bracelet."],["Pablo Raez Black Dial",999,"Dressy and bold: black dial with 24-hour markings, date window and steel bracelet."],["Casio Turquoise Dial",1499,"Stand out with a fresh turquoise dial, date window and steel bracelet. Marked 50M water resistant."],["Casio Silver Dial",1399,"Goes with everything: a bright silver dial, date window and steel bracelet. Marked 50M water resistant."],["Casio Green Dial",1499,"A confident pop of colour: glossy green dial, date window and steel bracelet. Marked 50M water resistant."],["Women’s Sample Rose",1299,"Placeholder until the seller’s own photo, name and price are added."],["Women’s Sample Gold",1299,"Placeholder until the seller’s own photo, name and price are added."],["Women’s Sample Silver",1299,"Placeholder until the seller’s own photo, name and price are added."]];
 const fam=i=>i>=8?"w":i>=5?"c":i,sib=i=>W.map((w,j)=>j).filter(j=>fam(j)===fam(i));
