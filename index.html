@@ -34,13 +34,15 @@ button,a.b{background:#d9b36c;color:#17120b;display:inline-block}input:not([type
 .dr{border:0;background:linear-gradient(#2a1d16,#17100c);transform:translateY(-30px) scale(.9);border-top:5px solid #fff0cd;border-bottom:14px solid #e9ddc8}
 .open .dr{box-shadow:inset 0 14px 30px #ffd28a30,inset 0 -18px 28px #ffd28a40}
 .dr .w{background:none;border:0;box-shadow:none;padding:8px 2px}
-.dr .pic{width:100%;max-width:150px;aspect-ratio:1;border-radius:50%;object-position:center 42%;border:7px solid #0b0b0d;box-shadow:0 0 0 2px #e8edf2,0 0 0 4px #5d646b,0 12px 18px #000;animation:wind 7s ease-in-out infinite alternate}
-@keyframes wind{from{rotate:-7deg}to{rotate:7deg}}
+.dr .pic{width:100%;max-width:150px;aspect-ratio:1;border-radius:50%;object-position:center 42%;border:7px solid #0b0b0d;box-shadow:0 0 0 2px #e8edf2,0 0 0 4px #5d646b,0 12px 18px #000;animation:wind 4s ease-in-out infinite alternate}
+@keyframes wind{from{rotate:-18deg}to{rotate:18deg}}
 .front{background:linear-gradient(#21160f,#0f0a07);border:0;border-top:3px solid #fff0cd;box-shadow:0 -4px 18px #ffcf8570;height:70px}
 .front span{height:6px;width:110px;background:linear-gradient(#f3f5f7,#6b7278)}
 @media(prefers-reduced-motion:reduce){.dr .pic{animation:none}}
 .open .dr{max-height:3000px;opacity:1;transform:none;visibility:visible}
 .dr span.pic{display:block}
+.front::after{content:"👆 Tap here to open";display:block;margin-top:10px;color:#fff0cd;font-weight:700}
+.open .front::after{content:"Tap here to close"}
 </style></head><body><main>
 <h1>The Watch Drawer</h1><p>Sample shop. Don’t pay or ship from it yet.</p>
 <section id="shop">
